@@ -1,0 +1,14 @@
+C:\Users\EXCALİBUR\source\repos\Staj2\Staj2\obj\Debug\net8.0\Staj2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\EXCALİBUR\source\repos\Staj2\Staj2\obj\Debug\net8.0\Staj2.AssemblyInfoInputs.cache
+C:\Users\EXCALİBUR\source\repos\Staj2\Staj2\obj\Debug\net8.0\Staj2.AssemblyInfo.cs
+C:\Users\EXCALİBUR\source\repos\Staj2\Staj2\obj\Debug\net8.0\Staj2.csproj.CoreCompileInputs.cache
+C:\Users\EXCALİBUR\source\repos\Staj2\Staj2\bin\Debug\net8.0\Staj2.exe
+C:\Users\EXCALİBUR\source\repos\Staj2\Staj2\bin\Debug\net8.0\Staj2.deps.json
+C:\Users\EXCALİBUR\source\repos\Staj2\Staj2\bin\Debug\net8.0\Staj2.runtimeconfig.json
+C:\Users\EXCALİBUR\source\repos\Staj2\Staj2\bin\Debug\net8.0\Staj2.dll
+C:\Users\EXCALİBUR\source\repos\Staj2\Staj2\bin\Debug\net8.0\Staj2.pdb
+C:\Users\EXCALİBUR\source\repos\Staj2\Staj2\obj\Debug\net8.0\Staj2.dll
+C:\Users\EXCALİBUR\source\repos\Staj2\Staj2\obj\Debug\net8.0\refint\Staj2.dll
+C:\Users\EXCALİBUR\source\repos\Staj2\Staj2\obj\Debug\net8.0\Staj2.pdb
+C:\Users\EXCALİBUR\source\repos\Staj2\Staj2\obj\Debug\net8.0\Staj2.genruntimeconfig.cache
+C:\Users\EXCALİBUR\source\repos\Staj2\Staj2\obj\Debug\net8.0\ref\Staj2.dll
